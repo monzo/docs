@@ -60,7 +60,7 @@ Monzo's Open Banking API enforces rate limits to maintain platform stability. We
 ### TPP Rate Limiting
 
 <aside class="notice">
-100 requests per second per a TPP
+100 requests per second per TPP
 </aside>
 
 This limit is shared across all endpoints of our Open Banking APIs and is applied collectively across all client IDs under the same organization ID.
@@ -75,7 +75,7 @@ If your request is affected by platform-wide rate limiting, it is likely due to 
 
 Our previous error structure included a `code` and `message`. These are now mapped to the new `OBErrorResponse1` as follows:
 
-| Previous Feild | New Feild                              |
+| Previous Field | New Field                              |
 | -------------- | -------------------------------------- |
 | `code`         | `OBErrorResponse1.Code`                |
 | `message`      | `OBErrorResponse1.OBError1[0].Message` |
